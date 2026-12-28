@@ -1,12 +1,7 @@
 window.PRODUCT_STATUS = [
   {
     id: "escritorio-blanco-gratis",
-    name: "Escritorio blanco con estantes — gratis",
-    sold: false,
-  },
-  {
-    id: "silla-oficina-gratis",
-    name: "Silla de oficina negra — gratis",
+    name: "Escritorio blanco con silla de oficina — gratis",
     sold: false,
   },
   {
