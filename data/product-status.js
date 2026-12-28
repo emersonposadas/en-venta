@@ -1,5 +1,15 @@
 window.PRODUCT_STATUS = [
   {
+    id: "escritorio-blanco-gratis",
+    name: "Escritorio blanco con estantes — gratis",
+    sold: false,
+  },
+  {
+    id: "silla-oficina-gratis",
+    name: "Silla de oficina negra — gratis",
+    sold: false,
+  },
+  {
     id: "ikea-smyga-cama-completa",
     name: "Cama completa IKEA SMYGA 90 × 200 cm",
     sold: false,

@@ -4,6 +4,112 @@ window.STORE_CONFIG = {
 
 window.PRODUCTS = [
   {
+    id: "escritorio-blanco-gratis",
+    nebenanUrl: "",
+    price: 0,
+    currency: "EUR",
+    category: {
+      es: "Muebles",
+      en: "Furniture",
+      de: "Moebel",
+    },
+    title: {
+      es: "Escritorio blanco con estantes — gratis",
+      en: "White desk with shelves — free",
+      de: "Weißer Schreibtisch mit Regalen — zu verschenken",
+    },
+    summary: {
+      es: "Regalo escritorio blanco con estantes laterales y compartimento con puerta. Usado, tal como se ve en las fotos. La silla también se regala y tiene su propio anuncio.",
+      en: "White desk with side shelves and a cupboard, free to collect. Used, as shown in the photos. The chair is also free and listed separately.",
+      de: "Weißer Schreibtisch mit seitlichen Regalfächern und einem Schrankfach zu verschenken. Gebraucht, wie auf den Fotos. Der Stuhl wird ebenfalls separat verschenkt.",
+    },
+    details: {
+      es: [
+        "Gratis",
+        "Color blanco, con espacio de almacenamiento lateral",
+        "Medidas y modelo no disponibles",
+        "El anuncio corresponde al escritorio; lámpara y otros accesorios no incluidos",
+        "Recogida a coordinar por WhatsApp",
+      ],
+      en: [
+        "Free",
+        "White, with side storage",
+        "Dimensions and model unavailable",
+        "This listing is for the desk; lamp and other accessories not included",
+        "Pickup to be arranged on WhatsApp",
+      ],
+      de: [
+        "Zu verschenken",
+        "Weiß, mit seitlichem Stauraum",
+        "Maße und Modell nicht bekannt",
+        "Dieses Angebot gilt für den Schreibtisch; Lampe und weiteres Zubehör nicht enthalten",
+        "Abholung per WhatsApp abstimmen",
+      ],
+    },
+    image: {
+      src: "assets/escritorio-silla-gratis-1.jpg",
+      accent: "#d8d6cc",
+      label: "Escritorio / Desk / Schreibtisch",
+    },
+    images: [
+      "assets/escritorio-silla-gratis-1.jpg",
+      "assets/escritorio-silla-gratis-2.jpg",
+    ],
+  },
+  {
+    id: "silla-oficina-gratis",
+    nebenanUrl: "",
+    price: 0,
+    currency: "EUR",
+    category: {
+      es: "Muebles",
+      en: "Furniture",
+      de: "Moebel",
+    },
+    title: {
+      es: "Silla de oficina negra — gratis",
+      en: "Black office chair — free",
+      de: "Schwarzer Bürostuhl — zu verschenken",
+    },
+    summary: {
+      es: "Regalo silla de oficina negra con respaldo de malla, reposabrazos y ruedas. Usada, tal como se ve en las fotos. El escritorio también se regala y tiene su propio anuncio.",
+      en: "Black office chair with mesh back, armrests and wheels, free to collect. Used, as shown in the photos. The desk is also free and listed separately.",
+      de: "Schwarzer Bürostuhl mit Netzrückenlehne, Armlehnen und Rollen zu verschenken. Gebraucht, wie auf den Fotos. Der Schreibtisch wird ebenfalls separat verschenkt.",
+    },
+    details: {
+      es: [
+        "Gratis",
+        "Respaldo de malla, reposabrazos y base con ruedas",
+        "Medidas y modelo no disponibles",
+        "El anuncio corresponde únicamente a la silla",
+        "Recogida a coordinar por WhatsApp",
+      ],
+      en: [
+        "Free",
+        "Mesh back, armrests and wheeled base",
+        "Dimensions and model unavailable",
+        "This listing is for the chair only",
+        "Pickup to be arranged on WhatsApp",
+      ],
+      de: [
+        "Zu verschenken",
+        "Netzrückenlehne, Armlehnen und Fußkreuz mit Rollen",
+        "Maße und Modell nicht bekannt",
+        "Dieses Angebot gilt nur für den Stuhl",
+        "Abholung per WhatsApp abstimmen",
+      ],
+    },
+    image: {
+      src: "assets/escritorio-silla-gratis-2.jpg",
+      accent: "#40484b",
+      label: "Silla / Chair / Stuhl",
+    },
+    images: [
+      "assets/escritorio-silla-gratis-2.jpg",
+      "assets/escritorio-silla-gratis-1.jpg",
+    ],
+  },
+  {
     id: "ikea-smyga-cama-completa",
     nebenanUrl: "",
     price: 99,
