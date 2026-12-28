@@ -6,7 +6,7 @@ window.PRODUCTS = [
   {
     "id": "ikea-armario-espejo-1",
     "nebenanUrl": "",
-    "price": 450,
+    "price": 179,
     "currency": "EUR",
     "category": {
       "es": "Muebles",
@@ -18,7 +18,7 @@ window.PRODUCTS = [
       "en": "IKEA wardrobe 1 with mirrored doors",
       "de": "IKEA Kleiderschrank 1 mit Spiegeltueren"
     },
-    "summary": {
+    "summary": {Kleiders
       "es": "Closet IKEA blanco con puertas de espejo y equipamiento interior incluido, tal como se muestra. Costó aproximadamente 900 EUR; se vende por 450 EUR para que se vaya pronto.",
       "en": "White IKEA wardrobe with mirrored doors and interior fittings included, as shown. Originally cost approximately EUR 900; offered for EUR 450 for a quick sale.",
       "de": "Weisser IKEA Kleiderschrank mit Spiegeltueren und Innenausstattung wie abgebildet. Urspruenglicher Kaufpreis ca. 900 EUR; fuer einen schnellen Verkauf jetzt 450 EUR."
@@ -62,7 +62,7 @@ window.PRODUCTS = [
   {
     "id": "ikea-armario-espejo-2",
     "nebenanUrl": "",
-    "price": 450,
+    "price": 179,
     "currency": "EUR",
     "category": {
       "es": "Muebles",
@@ -1200,7 +1200,7 @@ window.PRODUCTS = [
     summary: {
       es: "Set de copas para cerveza, utiles para degustacion o reuniones.",
       en: "Set of beer goblets, useful for tasting or gatherings.",
-      de: "Set Bierkelche, praktisch fuer Verkostung oder Besuch.",
+      de: "Sethttps://www.transporteslatinoberlin.com/es/ Bierkelche, praktisch fuer Verkostung oder Besuch.",
     },
     details: {
       es: [
