@@ -1,5 +1,12 @@
 window.PRODUCT_STATUS = [
   {
+    id: "ikea-smyga-cama-completa",
+    name: "Cama completa IKEA SMYGA 90 × 200 cm",
+    sold: false,
+    totalQuantity: 2,
+    availableQuantity: 2,
+  },
+  {
     id: "ikea-armario-espejo-1",
     name: "Closet IKEA 1 con puertas de espejo",
     sold: false,

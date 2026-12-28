@@ -4,6 +4,71 @@ window.STORE_CONFIG = {
 
 window.PRODUCTS = [
   {
+    id: "ikea-smyga-cama-completa",
+    nebenanUrl: "",
+    price: 99,
+    currency: "EUR",
+    category: {
+      es: "Muebles",
+      en: "Furniture",
+      de: "Moebel",
+    },
+    title: {
+      es: "Cama completa IKEA SMYGA 90 × 200 cm — 99 € cada una",
+      en: "Complete IKEA SMYGA bed 90 × 200 cm — €99 each",
+      de: "IKEA SMYGA Komplettbett 90 × 200 cm — 99 € pro Bett",
+    },
+    summary: {
+      es: "Dos camas iguales, disponibles por separado a 99 € cada una. Cada conjunto incluye estructura, colchón, cobija/edredón, almohada, sábana ajustable y fundas de edredón y almohada. Las dos camas completas cuestan 198 €.",
+      en: "Two identical beds, available separately for €99 each. Each set includes a bed frame, mattress, duvet, pillow, fitted sheet, duvet cover and pillowcase. Both complete beds cost €198.",
+      de: "Zwei identische Betten, einzeln für je 99 € erhältlich. Jedes Set enthält Bettgestell, Matratze, Bettdecke, Kissen, Spannbettlaken sowie Bettdecken- und Kissenbezug. Beide Komplettbetten zusammen kosten 198 €.",
+    },
+    details: {
+      es: [
+        "Precio por cama con todos los accesorios: 99 €; las dos juntas: 198 €",
+        "Cada conjunto incluye una unidad de cada artículo siguiente:",
+        "SMYGA: estructura de cama gris claro, 90 × 200 cm",
+        "ÅFJÄLL: colchón de espuma de firmeza media, blanco, 90 × 200 cm",
+        "SCHERSMIN: juego de funda de edredón y funda de almohada, gris beige, 140 × 200 / 80 × 80 cm",
+        "NATTJASMIN: sábana ajustable beige claro, 90 × 200 cm",
+        "SKOGSFRÄKEN: almohada alta, 80 × 80 cm",
+        "SÄFFEROT: cobija/edredón cálido, 140 × 200 cm",
+        "Recogida a coordinar por WhatsApp",
+      ],
+      en: [
+        "Price per bed with all accessories: €99; both together: €198",
+        "Each set includes one of each of the following items:",
+        "SMYGA: light grey bed frame, 90 × 200 cm",
+        "ÅFJÄLL: medium-firm white foam mattress, 90 × 200 cm",
+        "SCHERSMIN: grey-beige duvet cover and pillowcase set, 140 × 200 / 80 × 80 cm",
+        "NATTJASMIN: light beige fitted sheet, 90 × 200 cm",
+        "SKOGSFRÄKEN: high pillow, 80 × 80 cm",
+        "SÄFFEROT: warm duvet, 140 × 200 cm",
+        "Pickup to be arranged on WhatsApp",
+      ],
+      de: [
+        "Preis pro Bett inklusive aller Zubehörteile: 99 €; beide zusammen: 198 €",
+        "Jedes Set enthält jeweils ein Exemplar der folgenden Artikel:",
+        "SMYGA: Bettgestell, hellgrau, 90 × 200 cm",
+        "ÅFJÄLL: Schaummatratze, mittelfest/weiß, 90 × 200 cm",
+        "SCHERSMIN: Bettwäsche-Set, 2-teilig, graubeige, 140 × 200 / 80 × 80 cm",
+        "NATTJASMIN: Spannbettlaken, hellbeige, 90 × 200 cm",
+        "SKOGSFRÄKEN: Kissen, hoch, 80 × 80 cm",
+        "SÄFFEROT: Bettdecke, warm, 140 × 200 cm",
+        "Abholung per WhatsApp abstimmen",
+      ],
+    },
+    image: {
+      src: "assets/ikea-smyga-cama-completa-1.jpg",
+      accent: "#a5aaa7",
+      label: "SMYGA 90 × 200",
+    },
+    images: [
+      "assets/ikea-smyga-cama-completa-1.jpg",
+      "assets/ikea-smyga-cama-completa-2.jpg",
+    ],
+  },
+  {
     "id": "ikea-armario-espejo-1",
     "nebenanUrl": "",
     "price": 179,
@@ -18,7 +83,7 @@ window.PRODUCTS = [
       "en": "IKEA wardrobe 1 with mirrored doors",
       "de": "IKEA Kleiderschrank 1 mit Spiegeltueren"
     },
-    "summary": {Kleiders
+    "summary": {
       "es": "Closet IKEA blanco con puertas de espejo y equipamiento interior incluido, tal como se muestra. Costó aproximadamente 900 EUR; se vende por 450 EUR para que se vaya pronto.",
       "en": "White IKEA wardrobe with mirrored doors and interior fittings included, as shown. Originally cost approximately EUR 900; offered for EUR 450 for a quick sale.",
       "de": "Weisser IKEA Kleiderschrank mit Spiegeltueren und Innenausstattung wie abgebildet. Urspruenglicher Kaufpreis ca. 900 EUR; fuer einen schnellen Verkauf jetzt 450 EUR."
